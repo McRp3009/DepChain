@@ -1,0 +1,33 @@
+{
+  "nodes": [
+    {
+      "id": 0,
+      "address": "localhost",
+      "port": 5000,
+      "keys" : "../blockchain_keys/",
+      "behaviour" : "NORMAL"
+    },
+    {
+      "id": 1,
+      "address": "localhost",
+      "port": 6000,
+      "keys" : "../blockchain_keys/",
+      "behaviour" : "FAKE_STATE"
+    },
+    {
+      "id": 2,
+      "address": "localhost",
+      "port": 7000,
+      "keys" : "../blockchain_keys/",
+      "behaviour" : "NORMAL"
+    },
+    {
+      "id": 3,
+      "address": "localhost",
+      "port": 8000,
+      "keys" : "../blockchain_keys/",
+      "behaviour" : "NORMAL"
+    }
+  ],
+  "client" : "../blockchain_keys/"
+}

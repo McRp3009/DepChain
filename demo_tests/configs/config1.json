@@ -1,0 +1,49 @@
+{
+  "nodes": [
+    {
+      "id": 0,
+      "address": "localhost",
+      "port": 5000,
+      "keys" : "../blockchain_keys/",
+      "behaviour" : "NORMAL"
+    },
+    {
+      "id": 1,
+      "address": "localhost",
+      "port": 6000,
+      "keys" : "../blockchain_keys/",
+      "behaviour" : "NORMAL"
+    },
+    {
+      "id": 2,
+      "address": "localhost",
+      "port": 7000,
+      "keys" : "../blockchain_keys/",
+      "behaviour" : "NORMAL"
+    },
+    {
+      "id": 3,
+      "address": "localhost",
+      "port": 8000,
+      "keys" : "../blockchain_keys/",
+      "behaviour" : "NORMAL"
+    }
+  ],
+  "clients" : [
+    {
+      "name": "Alice",
+      "keys" : "../blockchain_keys/",
+      "account_address" : "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "name": "Bob",
+      "keys" : "../blockchain_keys/",
+      "account_address" : "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    {
+      "name": "Charlie",
+      "keys" : "../blockchain_keys/",
+      "account_address" : "cccccccccccccccccccccccccccccccccccccccc"
+    }
+  ]
+}
